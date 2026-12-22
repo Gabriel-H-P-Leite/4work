@@ -33,7 +33,4 @@ if pgrep -x "Hyprland" > /dev/null ; then
 	fi
 fi
 
-# opencode
-export PATH=/home/user/.opencode/bin:$PATH
-
 . "$HOME/.local/bin/env"

@@ -145,4 +145,17 @@ end)
 hl.bind("SUPER + minus", function()
     zoom(-0.5)
 end)
+-- TOGGLE MONITOR 2 / 3
+hl.bind("SUPER + SHIFT + M", function()
+    local p = io.popen("hyprctl monitors")
+    local saida = p and p:read("*a") or ""
+    if p then p:close() end
 
+    if saida:find("Integrated Tech Express Inc DP2VGA V235", 1, true) then
+        hl.exec_cmd('hyprctl keyword monitor "'..vars.monitor2..' ,disable"')
+        hl.exec_cmd('hyprctl keyword monitor "'..vars.monitor4..','..vars.resolution4..',auto,1"')
+    else
+        hl.exec_cmd('hyprctl keyword monitor "'..vars.monitor4..',disable"')
+        hl.exec_cmd('hyprctl keyword monitor "'..vars.monitor2..','..vars.resolution4..',auto,1"')
+    end
+end)

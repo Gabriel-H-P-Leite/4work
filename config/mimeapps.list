@@ -20,9 +20,11 @@ text/x-chdr=org.xfce.mousepad.desktop;
 text/x-c++src=org.xfce.mousepad.desktop;
 text/x-diff=org.xfce.mousepad.desktop;
 text/x-patch=org.xfce.mousepad.desktop;
+audio/mpeg=org.strawberrymusicplayer.strawberry.desktop;
+application/pdf=zen.desktop;
+application/x-mswinurl=org.xfce.mousepad.desktop;
 
 [Default Applications]
-# Texto e código
 text/plain=org.xfce.mousepad.desktop;
 text/markdown=org.xfce.mousepad.desktop;
 application/yaml=org.xfce.mousepad.desktop;
@@ -44,8 +46,6 @@ text/x-chdr=org.xfce.mousepad.desktop;
 text/x-c++src=org.xfce.mousepad.desktop;
 text/x-diff=org.xfce.mousepad.desktop;
 text/x-patch=org.xfce.mousepad.desktop;
-
-# Imagens
 image/jpeg=imv-dir.desktop;
 image/png=imv-dir.desktop;
 image/gif=imv-dir.desktop;
@@ -58,16 +58,12 @@ image/heic=imv-dir.desktop;
 image/heif=imv-dir.desktop;
 image/jp2=imv-dir.desktop;
 image/vnd.microsoft.icon=imv-dir.desktop;
-
-# Documentos
 application/pdf=org.pwmt.zathura.desktop;
 application/epub+zip=org.pwmt.zathura.desktop;
 application/oxps=org.pwmt.zathura.desktop;
 application/vnd.ms-xpsdocument=org.pwmt.zathura.desktop;
 application/x-cbz=org.pwmt.zathura.desktop;
 application/vnd.comicbook+zip=org.pwmt.zathura.desktop;
-
-# Vídeo
 video/mp4=mpv.desktop;
 video/x-matroska=mpv.desktop;
 video/webm=mpv.desktop;
@@ -79,8 +75,6 @@ video/x-flv=mpv.desktop;
 video/3gpp=mpv.desktop;
 video/mp2t=mpv.desktop;
 video/x-ms-wmv=mpv.desktop;
-
-# Áudio
 audio/mpeg=mpv.desktop;
 audio/flac=mpv.desktop;
 audio/x-flac=mpv.desktop;
@@ -98,8 +92,6 @@ audio/x-matroska=mpv.desktop;
 audio/x-ms-wma=mpv.desktop;
 audio/x-mpegurl=mpv.desktop;
 audio/x-scpls=mpv.desktop;
-
-# Arquivos e sistema
 inode/directory=thunar.desktop;
 x-scheme-handler/terminal=kitty.desktop;
 x-scheme-handler/discord=vesktop.desktop
@@ -108,4 +100,4 @@ x-scheme-handler/http=firefox.desktop
 x-scheme-handler/https=firefox.desktop
 x-scheme-handler/about=firefox.desktop
 x-scheme-handler/unknown=firefox.desktop
-
+x-scheme-handler/discord-460807638964371468=discord-460807638964371468.desktop
